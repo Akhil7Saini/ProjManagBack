@@ -1,0 +1,22 @@
+{
+  "name": "project_management_backend",
+  "version": "1.0.0",
+  "description": "A project management application for beginners",
+  "keywords": [
+    "Backend",
+    "Project",
+    "1",
+    "API",
+    "Creation"
+  ],
+  "license": "ISC",
+  "author": "Akhil Saini",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
