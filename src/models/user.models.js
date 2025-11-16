@@ -106,7 +106,7 @@ const userSchema = new Schema(
         // Stores hashed reset-token and expiry timestamp
         // Used for secure password reset workflow
         // ---------------------------------------------------------
-        forgotPassword:{
+        forgotPasswordToken:{
             type: String
         },
         forgotPasswordExpiry:{

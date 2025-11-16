@@ -23,7 +23,7 @@ const sendEmail = async (options) => {
     // 2️⃣ Generate the actual email content
     // Converts the Mailgen content (body, intro, button, outro) into readable formats
     const emailTextual = mailGenerator.generatePlaintext(options.mailgenContent); // plain text version
-    const emailHlml  = mailGenerator.generate(options.mailgenContent);   // HTML version (typo: should be generate(), not generatePlaintext)
+    const emailHtml  = mailGenerator.generate(options.mailgenContent);   // HTML version (typo: should be generate(), not generatePlaintext)
 
     // 3️⃣ Create a transporter using nodemailer
     // Defines SMTP configuration for sending emails (Mailtrap is used for testing)
@@ -43,7 +43,7 @@ const sendEmail = async (options) => {
         to: options.email,                    // recipient email address
         subject: options.subject,             // email subject line
         text: emailTextual,                   // plain text version of email
-        html: emailHlml                       // HTML version of email
+        html: emailHtml                       // HTML version of email
     };
 
     // 5️⃣ Try sending the email
